@@ -44,7 +44,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 017 | [hOCR, TSV, and other output formats](chapters/017-hocr-tsv-and-other-output-formats.md) | Complete |
 | 018 | [Image preprocessing for better OCR](chapters/018-image-preprocessing-for-better-ocr.md) | Complete |
 | 019 | [Rotation, skew, and page layout](chapters/019-rotation-skew-and-page-layout.md) | Complete |
-| 020 | [Browser file upload and drag and drop](chapters/020-browser-file-upload-and-drag-and-drop.md) | Planned |
+| 020 | [Browser file upload and drag and drop](chapters/020-browser-file-upload-and-drag-and-drop.md) | Complete |
 | 021 | [Camera capture and live image workflows](chapters/021-camera-capture-and-live-image-workflows.md) | Planned |
 | 022 | [Using Tesseract.js in Node.js](chapters/022-using-tesseract-js-in-nodejs.md) | Planned |
 | 023 | [Using Tesseract.js in modern frontend frameworks](chapters/023-using-tesseract-js-in-modern-frontend-frameworks.md) | Planned |
