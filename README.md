@@ -61,7 +61,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 034 | [Deployment and production readiness](chapters/034-deployment-and-production-readiness.md) | Complete |
 | 035 | [Build an image-to-text web app](chapters/035-building-an-image-to-text-web-app.md) | Complete |
 | 036 | [Build a batch document reader](chapters/036-building-a-batch-document-reader.md) | Complete |
-| 037 | [Capstone: document OCR workflow](chapters/037-capstone-document-ocr-workflow.md) | Planned |
+| 037 | [Capstone: document OCR workflow](chapters/037-capstone-document-ocr-workflow.md) | Complete |
 | 038 | [Best practices and design tradeoffs](chapters/038-best-practices-and-design-tradeoffs.md) | Planned |
 | 039 | [Glossary and API quick reference](chapters/039-glossary-and-api-quick-reference.md) | Planned |
 | 040 | [Further learning and official resources](chapters/040-further-learning-and-official-resources.md) | Planned |
