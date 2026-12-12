@@ -63,7 +63,7 @@ Clear, evenly lit, high-resolution images usually work better than tiny, tilted,
 
 If the result is poor, do not immediately add more code. First inspect the original image, crop to the region containing text, improve contrast or scale, choose the correct language, and compare results. Keep a small set of sample images so changes can be evaluated consistently.
 
-## Try it yourself
+## Exercises: try it yourself
 
 1. Find or create a non-sensitive image containing one short, clearly printed English sentence. Predict what OCR might get wrong.
 2. Run the example and write down the exact output, including punctuation and line breaks.

@@ -23,6 +23,8 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 
 ## Course contents and progress
 
+All **40 of 40 chapters are complete**. Every chapter includes beginner-friendly explanations, examples, exercises, challenges, and answers.
+
 | # | Chapter | Status |
 |---|---|---|
 | 001 | [Introduction to OCR and Tesseract.js](chapters/001-introduction-to-ocr-and-tesseract-js.md) | Complete |
