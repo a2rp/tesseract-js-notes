@@ -58,7 +58,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 031 | [Security, privacy, and untrusted files](chapters/031-security-privacy-and-untrusted-files.md) | Complete |
 | 032 | [Testing, mocking, and quality checks](chapters/032-testing-mocking-and-quality-checks.md) | Complete |
 | 033 | [Debugging common problems](chapters/033-debugging-common-problems.md) | Complete |
-| 034 | [Deployment and production readiness](chapters/034-deployment-and-production-readiness.md) | Planned |
+| 034 | [Deployment and production readiness](chapters/034-deployment-and-production-readiness.md) | Complete |
 | 035 | [Build an image-to-text web app](chapters/035-building-an-image-to-text-web-app.md) | Planned |
 | 036 | [Build a batch document reader](chapters/036-building-a-batch-document-reader.md) | Planned |
 | 037 | [Capstone: document OCR workflow](chapters/037-capstone-document-ocr-workflow.md) | Planned |
