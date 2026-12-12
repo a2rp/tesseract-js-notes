@@ -28,7 +28,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 001 | [Introduction to OCR and Tesseract.js](chapters/001-introduction-to-ocr-and-tesseract-js.md) | Complete |
 | 002 | [How OCR works: images, text, and confidence](chapters/002-how-ocr-works-images-text-and-confidence.md) | Complete |
 | 003 | [What Tesseract.js is and when to use it](chapters/003-what-tesseract-js-is-and-when-to-use-it.md) | Complete |
-| 004 | [Prerequisites: JavaScript and project basics](chapters/004-prerequisites-javascript-and-project-basics.md) | Planned |
+| 004 | [Prerequisites: JavaScript and project basics](chapters/004-prerequisites-javascript-and-project-basics.md) | Complete |
 | 005 | [Installation and project setup](chapters/005-installation-and-project-setup.md) | Planned |
 | 006 | [Your first OCR program](chapters/006-first-ocr-program.md) | Planned |
 | 007 | [Understanding workers and their lifecycle](chapters/007-understanding-workers-and-their-lifecycle.md) | Planned |
