@@ -47,7 +47,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 020 | [Browser file upload and drag and drop](chapters/020-browser-file-upload-and-drag-and-drop.md) | Complete |
 | 021 | [Camera capture and live image workflows](chapters/021-camera-capture-and-live-image-workflows.md) | Complete |
 | 022 | [Using Tesseract.js in Node.js](chapters/022-using-tesseract-js-in-nodejs.md) | Complete |
-| 023 | [Using Tesseract.js in modern frontend frameworks](chapters/023-using-tesseract-js-in-modern-frontend-frameworks.md) | Planned |
+| 023 | [Using Tesseract.js in modern frontend frameworks](chapters/023-using-tesseract-js-in-modern-frontend-frameworks.md) | Complete |
 | 024 | [Workers, language data, and asset paths](chapters/024-workers-language-data-and-asset-paths.md) | Planned |
 | 025 | [Build tools, TypeScript, and module configuration](chapters/025-build-tools-typescript-and-module-configuration.md) | Planned |
 | 026 | [PDF-to-image workflows and PDF.js](chapters/026-pdf-to-image-workflows-and-pdfjs.md) | Planned |
