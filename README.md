@@ -39,7 +39,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 012 | [Progress, logging, and status events](chapters/012-progress-logging-and-status-events.md) | Complete |
 | 013 | [Error handling and recovery](chapters/013-error-handling-and-recovery.md) | Complete |
 | 014 | [Recognition options and page segmentation](chapters/014-recognition-options-and-page-segmentation.md) | Complete |
-| 015 | [Reading plain text and confidence scores](chapters/015-reading-plain-text-and-confidence-scores.md) | Planned |
+| 015 | [Reading plain text and confidence scores](chapters/015-reading-plain-text-and-confidence-scores.md) | Complete |
 | 016 | [Structured output: words, lines, and blocks](chapters/016-structured-output-words-lines-and-blocks.md) | Planned |
 | 017 | [hOCR, TSV, and other output formats](chapters/017-hocr-tsv-and-other-output-formats.md) | Planned |
 | 018 | [Image preprocessing for better OCR](chapters/018-image-preprocessing-for-better-ocr.md) | Planned |
