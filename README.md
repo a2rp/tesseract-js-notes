@@ -36,7 +36,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 009 | [Supported image inputs and file handling](chapters/009-supported-image-inputs-and-file-handling.md) | Complete |
 | 010 | [Language data and language codes](chapters/010-language-data-and-language-codes.md) | Complete |
 | 011 | [Recognizing multiple languages](chapters/011-recognizing-multiple-languages.md) | Complete |
-| 012 | [Progress, logging, and status events](chapters/012-progress-logging-and-status-events.md) | Planned |
+| 012 | [Progress, logging, and status events](chapters/012-progress-logging-and-status-events.md) | Complete |
 | 013 | [Error handling and recovery](chapters/013-error-handling-and-recovery.md) | Planned |
 | 014 | [Recognition options and page segmentation](chapters/014-recognition-options-and-page-segmentation.md) | Planned |
 | 015 | [Reading plain text and confidence scores](chapters/015-reading-plain-text-and-confidence-scores.md) | Planned |
