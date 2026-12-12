@@ -56,7 +56,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 029 | [Caching and avoiding duplicate work](chapters/029-caching-and-avoiding-duplicate-work.md) | Complete |
 | 030 | [Accessibility, user feedback, and responsive UI](chapters/030-accessibility-user-feedback-and-responsive-ui.md) | Complete |
 | 031 | [Security, privacy, and untrusted files](chapters/031-security-privacy-and-untrusted-files.md) | Complete |
-| 032 | [Testing, mocking, and quality checks](chapters/032-testing-mocking-and-quality-checks.md) | Planned |
+| 032 | [Testing, mocking, and quality checks](chapters/032-testing-mocking-and-quality-checks.md) | Complete |
 | 033 | [Debugging common problems](chapters/033-debugging-common-problems.md) | Planned |
 | 034 | [Deployment and production readiness](chapters/034-deployment-and-production-readiness.md) | Planned |
 | 035 | [Build an image-to-text web app](chapters/035-building-an-image-to-text-web-app.md) | Planned |
