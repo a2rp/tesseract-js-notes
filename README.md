@@ -34,7 +34,7 @@ The examples target the current Tesseract.js v7 API unless a chapter clearly lab
 | 007 | [Understanding workers and their lifecycle](chapters/007-understanding-workers-and-their-lifecycle.md) | Complete |
 | 008 | [The recognize API and its results](chapters/008-recognize-api-and-recognition-results.md) | Complete |
 | 009 | [Supported image inputs and file handling](chapters/009-supported-image-inputs-and-file-handling.md) | Complete |
-| 010 | [Language data and language codes](chapters/010-language-data-and-language-codes.md) | Planned |
+| 010 | [Language data and language codes](chapters/010-language-data-and-language-codes.md) | Complete |
 | 011 | [Recognizing multiple languages](chapters/011-recognizing-multiple-languages.md) | Planned |
 | 012 | [Progress, logging, and status events](chapters/012-progress-logging-and-status-events.md) | Planned |
 | 013 | [Error handling and recovery](chapters/013-error-handling-and-recovery.md) | Planned |
